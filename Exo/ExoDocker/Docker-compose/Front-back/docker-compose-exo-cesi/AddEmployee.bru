@@ -1,0 +1,30 @@
+meta {
+  name: AddEmployee
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/employees
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+   "firstName" : "Quentin",
+    "lastName": "Wisniewski",
+    "email":"quentin@gmail.com",
+    "phoneNumber":"0679684355",
+    "department":"IT"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

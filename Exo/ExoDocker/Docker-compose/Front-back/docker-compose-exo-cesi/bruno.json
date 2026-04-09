@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "docker-compose-exo-cesi",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
